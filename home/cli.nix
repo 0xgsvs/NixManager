@@ -10,11 +10,11 @@
   # CLI tools
   home.packages = with pkgs; [
     dust
-    tokei
     tree-sitter
-    usql
     xh
-    turso
     lazysql
+    usql
+    radare2
+    ninja
   ];
 }

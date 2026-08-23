@@ -5,7 +5,7 @@
     ./shell.nix
     ./dev.nix
     ./cli.nix
-    ./services.nix
+    ./containers.nix
   ];
   home = {
     username = "greed";

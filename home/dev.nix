@@ -6,30 +6,22 @@
       enableFishIntegration = true;
     };
 
-    jujutsu = {
-      enable = true;
-      settings = { };
-    };
+    jujutsu.enable = true;
 
-    jjui = {
-      enable = true;
-      settings = { };
-    };
+    jjui.enable = true;
     mergiraf.enable = true;
   };
 
   home.packages = with pkgs; [
-    # treesitter parsers
-    # tree-sitter-grammars.tree-sitter-<lang>
-
     lazydocker
     lazygit
 
     # LSPs & Formatters
     typescript-language-server
     vscode-json-languageserver
-    # asm-lsp
     taplo
+    oxfmt
+    oxlint
     lua-language-server
     stylua
     usage

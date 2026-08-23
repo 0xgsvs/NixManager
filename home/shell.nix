@@ -12,7 +12,7 @@
     };
 
     direnv = {
-      # enable = true;
+      enable = true;
       enableBashIntegration = true;
       enableFishIntegration = true;
       nix-direnv.enable = true;

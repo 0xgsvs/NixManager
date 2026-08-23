@@ -1,11 +1,5 @@
-{ pkgs,  ... }:
+{ pkgs, ... }:
 {
-  nixpkgs = {
-    config.allowUnfree = true;
-    overlays = [
-    ];
-  };
-
   programs.nh = {
     enable = true;
     homeFlake = /home/greed/.config/nix_system;
@@ -22,6 +16,7 @@
     nixfmt-tree
     nix-prefetch-github
     nix-update
+    nix-init
     nixpkgs-reviewFull
   ];
 }
